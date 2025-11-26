@@ -1,0 +1,6 @@
+title: "Harleen's Creative Space"
+baseurl: ""
+url: "https://yourusername.github.io/mtm6407-static-site-harleen"
+theme: minima
+plugins:
+  - jekyll-feed
